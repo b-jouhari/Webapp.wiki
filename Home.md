@@ -35,7 +35,7 @@ The following choices were made in the development of this app:
 
 **Asynchronous web scraping**: Asynchronous web scraping was chosen to improve the performance of the app. It allows the user to continue interacting with the app while the web scraping operations are running. 
 
-**TDD**: The code is well-tested, with unit tests covering all of the major functionality.
+**TDD**: The code is well-tested, with unit tests covering most of the major functionality.
 
 ## How to Use the App 
 
